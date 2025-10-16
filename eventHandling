@@ -1,0 +1,5 @@
+cd file:///C:/Users/AKSHAD/Desktop/FED/eventHandling.html
+git init
+
+git commit -m "Initial commit - added ClickEvent component"
+
